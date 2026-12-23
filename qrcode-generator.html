@@ -2,40 +2,213 @@
 <html lang="de">
 <head>
 <meta charset="UTF-8">
-<title>QR Code – rustemaj-bau.com</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rustemaj weiterempfehlen | QR-Code & Link – Handwerker Stockach</title>
+<meta name="description" content="Zufrieden mit Rustemaj Dienstleistungen? Teilen Sie uns per QR-Code, WhatsApp oder Link mit Nachbarn, Freunden und Familie. Handwerker für Stockach und die Bodenseeregion.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="icon" type="image/png" href="/logo.png">
+<link rel="apple-touch-icon" href="/logo.png">
+<link rel="canonical" href="https://rustemaj-bau.com/qrcode-generator">
+<meta property="og:title" content="Rustemaj Dienstleistungen weiterempfehlen">
+<meta property="og:description" content="Ihr Handwerker in Stockach und am Bodensee: Sanierung, Renovierung, Abriss, Entrümpelung, Hausmeisterdienst. Jetzt weitersagen.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://rustemaj-bau.com/qrcode-generator">
+<meta property="og:image" content="https://rustemaj-bau.com/logo.png">
+<meta property="og:locale" content="de_DE">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles-sections.css">
+<link rel="stylesheet" href="styles-subpages.css">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://rustemaj-bau.com/"},{"@type":"ListItem","position":2,"name":"Weiterempfehlen","item":"https://rustemaj-bau.com/qrcode-generator"}]},{"@type":"WebPage","name":"Rustemaj Dienstleistungen weiterempfehlen","url":"https://rustemaj-bau.com/qrcode-generator","about":{"@type":"LocalBusiness","name":"Rustemaj Dienstleistungen","url":"https://rustemaj-bau.com","telephone":"+4915732421870","address":{"@type":"PostalAddress","streetAddress":"Galgenäcker 24","addressLocality":"Stockach","postalCode":"78333","addressCountry":"DE"}}}]}
+</script>
 <style>
-  body{font-family:system-ui,sans-serif;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:100vh;margin:0;background:#F5F1EA;gap:1.5rem}
-  h1{font-size:1.25rem;color:#1A1A1A;margin:0}
-  #qr{background:#fff;padding:24px;border-radius:4px;box-shadow:0 2px 20px rgba(0,0,0,.1)}
-  button{background:#A8331C;color:#fff;border:none;padding:.875rem 2rem;font-size:1rem;font-weight:600;border-radius:2px;cursor:pointer}
-  button:hover{background:#7A2614}
-  p{font-size:.875rem;color:#7A7570;margin:0}
+  .share-section{padding:clamp(2.5rem,7vw,5rem) 0;background:#fff;border-bottom:var(--bl)}
+  .share-grid{display:grid;gap:2.5rem;align-items:center}
+  .qr-card{justify-self:center;background:var(--bone);border:var(--bl);padding:1.5rem;text-align:center;max-width:360px;width:100%}
+  .qr-card #qr{background:#fff;padding:16px;display:inline-block;line-height:0}
+  .qr-card #qr img,.qr-card #qr canvas{width:100%!important;max-width:260px;height:auto!important}
+  .qr-url{font-size:.8125rem;color:var(--graphite);margin:.875rem 0 1.125rem;word-break:break-all}
+  .qr-card .btn-primary{width:100%;border:none;cursor:pointer;font-family:inherit}
+  .share-copy h2{font-size:clamp(1.5rem,4vw,2.25rem);font-weight:700;letter-spacing:-.02em;color:var(--charcoal);margin-bottom:1rem}
+  .share-copy p{font-size:.9375rem;line-height:1.75;color:var(--graphite);margin-bottom:1rem;max-width:36rem}
+  .share-steps{list-style:none;padding:0;margin:1.5rem 0;display:grid;gap:.875rem}
+  .share-steps li{display:flex;gap:.875rem;align-items:flex-start;font-size:.9375rem;line-height:1.6;color:var(--graphite)}
+  .share-steps b{flex:0 0 2rem;height:2rem;display:flex;align-items:center;justify-content:center;background:var(--brick);color:var(--bone);font-size:.875rem;border-radius:2px}
+  .share-buttons{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
+  .share-buttons button,.share-buttons a{font-family:inherit;cursor:pointer}
+  .btn-outline{display:inline-block;background:transparent;color:var(--brick);border:2px solid var(--brick);font-weight:600;font-size:.9375rem;padding:.75rem 1.5rem;border-radius:2px;transition:background .2s,color .2s}
+  .btn-outline:hover{background:var(--brick);color:var(--bone)}
+  .share-note{font-size:.8125rem;color:var(--graphite);min-height:1.25rem;margin-top:.75rem}
+  @media(min-width:860px){.share-grid{grid-template-columns:360px 1fr;gap:4rem}.qr-card{justify-self:start}}
 </style>
+<!-- rb-einwilligung -->
+<link rel="stylesheet" href="einwilligung.css?v=01b2ee5a">
+<script src="einwilligung.js?v=01b2ee5a" defer></script>
+<!-- /rb-einwilligung -->
 </head>
 <body>
-<h1>QR Code – rustemaj-bau.com</h1>
-<div id="qr"></div>
-<p>https://rustemaj-bau.com/</p>
-<button onclick="download()">PNG herunterladen</button>
+
+<header class="site-header scrolled" id="site-header">
+  <div class="container header-inner">
+    <a href="/" class="header-logo">
+      <img src="logo-final.png" alt="Rustemaj Dienstleistungen Stockach" class="nav-logo">
+    </a>
+    <nav class="primary-nav" id="primaryNav">
+      <a href="/#leistungen">Leistungen</a>
+      <a href="/#rezensionen">Bewertungen</a>
+      <a href="/#kontakt" class="nav-cta">Kontakt</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Menü öffnen" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<section class="sub-hero">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">Startseite</a> &rsaquo; Weiterempfehlen
+    </nav>
+    <h1 class="sub-h1">Zufrieden mit unserer Arbeit?<br><em>Sagen Sie es weiter.</em></h1>
+    <p class="sub-lead">Die meisten unserer Aufträge in Stockach und am Bodensee kommen über Empfehlungen. Wenn Sie jemanden kennen, der saniert, renoviert, umbaut oder ausräumt: Teilen Sie einfach diesen QR-Code oder den Link. Das hilft uns mehr als jede Werbung.</p>
+    <div class="sub-cta-row">
+      <a href="/#kontakt" class="btn-primary">Selbst ein Angebot anfragen</a>
+      <a href="tel:+4915732421870" class="btn-text">☎ +49 157 32421870</a>
+    </div>
+  </div>
+</section>
+
+<section class="share-section">
+  <div class="container share-grid">
+    <div class="qr-card">
+      <div id="qr" role="img" aria-label="QR-Code zur Website rustemaj-bau.com"></div>
+      <p class="qr-url">rustemaj-bau.com</p>
+      <button type="button" class="btn-primary" id="qrDownload">QR-Code als Bild speichern</button>
+    </div>
+
+    <div class="share-copy">
+      <h2>So einfach geht's</h2>
+      <ul class="share-steps">
+        <li><b>1</b><span>QR-Code auf dem Handy zeigen oder als Bild speichern, z.&nbsp;B. für den Aushang im Treppenhaus oder im Vereinsheim.</span></li>
+        <li><b>2</b><span>Oder den Link direkt per WhatsApp an Freunde, Nachbarn oder die Familie schicken.</span></li>
+        <li><b>3</b><span>Wer scannt, landet auf unserer Website und erreicht Arjent Rustemaj direkt per Telefon, WhatsApp oder E-Mail.</span></li>
+      </ul>
+      <div class="share-buttons">
+        <!-- Button statt Link: sonst zählt einwilligung.js das Teilen als Kontakt-Klick (whatsapp_click) -->
+        <button type="button" class="btn-primary" id="shareWa" style="border:none">Per WhatsApp teilen</button>
+        <button type="button" class="btn-outline" id="shareNative" hidden>Teilen …</button>
+        <button type="button" class="btn-outline" id="shareCopy">Link kopieren</button>
+      </div>
+      <p class="share-note" id="shareNote" aria-live="polite"></p>
+    </div>
+  </div>
+</section>
+
+<section class="cta-section">
+  <div class="container">
+    <h2>Sie haben selbst ein Projekt?</h2>
+    <p>Kostenloses Erstgespräch, unverbindliches Angebot. Wir melden uns innerhalb von 24 Stunden, meist noch am selben Tag.</p>
+    <div class="cta-links">
+      <a href="tel:+4915732421870" class="btn-primary">☎ Jetzt anrufen</a>
+      <a href="https://wa.me/4915732421870" class="btn-primary" target="_blank" rel="noopener">WhatsApp schreiben</a>
+      <a href="mailto:info@rustemaj-bau.com" class="btn-text">E-Mail senden →</a>
+    </div>
+  </div>
+</section>
+
+<section class="related-section">
+  <div class="container">
+    <h3>Unsere Leistungen in Stockach</h3>
+    <div class="related-links">
+      <a href="/sanierung-stockach" class="related-link">Sanierung Stockach</a>
+      <a href="/renovierung-stockach" class="related-link">Renovierung Stockach</a>
+      <a href="/abriss-entkernung-stockach" class="related-link">Abriss & Durchbrüche</a>
+      <a href="/entruempelung-stockach" class="related-link">Entrümpelung Stockach</a>
+      <a href="/hausmeisterdienst-stockach" class="related-link">Hausmeisterdienst Stockach</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <img src="logo-final.png" alt="Rustemaj Dienstleistungen" class="footer-logo">
+    </div>
+    <address class="footer-address">Galgenäcker 24 · 78333 Stockach</address>
+    <nav class="footer-meta">
+      <a href="https://www.instagram.com/rustemaj_dienstleistungen/" target="_blank" rel="noopener">Instagram</a>
+      <a href="/impressum.html">Impressum</a>
+      <a href="/datenschutz.html">Datenschutz</a>
+      <a href="#cookie-einstellungen" role="button" data-rb-open>Cookie-Einstellungen</a>
+    </nav>
+    <p class="footer-copyright">© 2026 Rustemaj Dienstleistungen</p>
+  </div>
+</footer>
+
+<div class="fab-wrap">
+  <a href="https://wa.me/4915732421870" target="_blank" rel="noopener" class="fab fab-wa" aria-label="WhatsApp"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+</div>
 
 <script>
-const qr = new QRCode(document.getElementById('qr'), {
-  text: 'https://rustemaj-bau.com/',
-  width: 300,
-  height: 300,
-  colorDark: '#1A1A1A',
-  colorLight: '#ffffff',
-  correctLevel: QRCode.CorrectLevel.H
-});
-
-function download() {
-  const canvas = document.querySelector('#qr canvas');
-  const link = document.createElement('a');
-  link.download = 'rustemaj-qrcode.png';
-  link.href = canvas.toDataURL('image/png');
-  link.click();
-}
+const burger=document.getElementById('burger'),nav=document.getElementById('primaryNav');
+const closeMenu=()=>{nav.classList.remove('open');burger.classList.remove('open');burger.setAttribute('aria-expanded','false')};
+burger.addEventListener('click',()=>{const o=nav.classList.toggle('open');burger.classList.toggle('open',o);burger.setAttribute('aria-expanded',String(o))});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));
+document.addEventListener('click',e=>{if(nav.classList.contains('open')&&!nav.contains(e.target)&&!burger.contains(e.target))closeMenu()});
 </script>
+
+<script>
+(function () {
+  // Scans per QR-Code erscheinen in GA4 unter Quelle "qr-code"
+  var QR_URL = 'https://rustemaj-bau.com/?utm_source=qr-code&utm_medium=offline&utm_campaign=empfehlung';
+  var SHARE_URL = 'https://rustemaj-bau.com/?utm_source=empfehlung&utm_medium=link';
+  var note = document.getElementById('shareNote');
+  // Nur aktiv, wenn der Besucher Statistik akzeptiert hat (gtag wird erst dann geladen)
+  function track(name) { if (typeof window.gtag === 'function') window.gtag('event', name); }
+
+  new QRCode(document.getElementById('qr'), {
+    text: QR_URL, width: 600, height: 600,
+    colorDark: '#1A1A1A', colorLight: '#ffffff',
+    correctLevel: QRCode.CorrectLevel.H
+  });
+
+  document.getElementById('qrDownload').addEventListener('click', function () {
+    var canvas = document.querySelector('#qr canvas');
+    if (!canvas) return;
+    var a = document.createElement('a');
+    a.download = 'rustemaj-qrcode.png';
+    a.href = canvas.toDataURL('image/png');
+    document.body.appendChild(a); a.click(); a.remove();
+    track('qr_download');
+  });
+
+  document.getElementById('shareWa').addEventListener('click', function () {
+    var text = 'Guter Handwerker in Stockach und am Bodensee: Rustemaj Dienstleistungen ' +
+      'https://rustemaj-bau.com/?utm_source=empfehlung&utm_medium=whatsapp';
+    window.open('https://wa.me/?text=' + encodeURIComponent(text), '_blank', 'noopener');
+    track('share_whatsapp');
+  });
+
+  var nativeBtn = document.getElementById('shareNative');
+  if (navigator.share) {
+    nativeBtn.hidden = false;
+    nativeBtn.addEventListener('click', function () {
+      navigator.share({ title: 'Rustemaj Dienstleistungen', text: 'Guter Handwerker in Stockach und am Bodensee:', url: SHARE_URL })
+        .then(function () { track('share_native'); }).catch(function () {});
+    });
+  }
+
+  document.getElementById('shareCopy').addEventListener('click', function () {
+    var done = function () { note.textContent = 'Link kopiert. Jetzt einfach einfügen und abschicken.'; track('share_copy'); };
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(SHARE_URL).then(done, function () { note.textContent = SHARE_URL; });
+    } else {
+      note.textContent = SHARE_URL;
+    }
+  });
+})();
+</script>
+
 </body>
 </html>
