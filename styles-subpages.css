@@ -150,3 +150,20 @@ details[open] .faq-q::after{transform:rotate(90deg)}
   .service-card p{font-size:.9375rem}
   .sub-photo{height:520px}
 }
+
+@media (min-width:1024px){
+  .related-links{display:grid;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}
+  .related-link{display:flex;align-items:center;justify-content:center;text-align:center}
+}
+
+/* Karten: 4 Stück = 2x2, ab 1280px 4 nebeneinander. 3 Stück (Sanierung) = 3 nebeneinander */
+.services-grid{grid-template-columns:1fr}
+@media (min-width:640px){
+  .services-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (min-width:1024px){
+  .services-grid:has(>:nth-child(3):last-child){grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (min-width:1280px){
+  .services-grid:not(:has(>:nth-child(3):last-child)){grid-template-columns:repeat(4,minmax(0,1fr))}
+}

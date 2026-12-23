@@ -173,3 +173,15 @@
 @keyframes fadeUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
 .toast{position:fixed;bottom:5.5rem;left:50%;transform:translateX(-50%) translateY(10px);background:var(--charcoal);color:var(--bone);padding:.625rem 1.375rem;border-radius:2px;font-size:.8125rem;box-shadow:0 4px 20px rgba(26,26,26,.25);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:9999;white-space:nowrap}
 .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+@media (min-width:1024px){
+  .leistungen-list{grid-template-columns:repeat(2,1fr);gap:1.5rem}
+  .leistung-content{padding:1.5rem 1.5rem 1.25rem}
+  .leistung-content h3{font-size:1.25rem;margin-bottom:.625rem}
+  .leistung-content p{font-size:.9375rem;line-height:1.65}
+  .leistung-image{aspect-ratio:16/9;margin-top:auto}
+  .footer-leistungen{flex-direction:column;align-items:flex-end;gap:.4rem;opacity:1}
+  .footer-leistungen a{font-size:.8125rem}
+  .footer-address{text-align:center}
+  .footer-leistungen~.footer-meta{grid-column:1/-1;justify-content:center}
+}
